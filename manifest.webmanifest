@@ -1,0 +1,10 @@
+{
+  "name": "Livestock Care",
+  "short_name": "Livestock",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f1e4",
+  "theme_color": "#1c3a2b",
+  "lang": "en"
+}

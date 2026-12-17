@@ -1,0 +1,12 @@
+{
+  "name": "livestock-care",
+  "version": "1.0.0",
+  "description": "Offline-first livestock management app for rural farmers",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node --test tests/logic.test.js"
+  },
+  "license": "MIT"
+}
